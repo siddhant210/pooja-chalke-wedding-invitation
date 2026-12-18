@@ -92,7 +92,7 @@ html[lang=mr] #intro .names{font-family:'Rozha One',serif;font-size:clamp(38px,9
 
 <!-- ============ HERO ============ -->
 <style>
-#hero{position:relative;min-height:100svh;padding:calc(env(safe-area-inset-top) + 90px) 0 0;overflow:hidden;background:linear-gradient(180deg,#FBEFE7,#F7E2D7 60%,#F3D8CB);text-align:center}
+#hero{position:relative;min-height:100svh;padding:calc(env(safe-area-inset-top) + 90px) 0 64px;overflow:hidden;background:linear-gradient(180deg,#FBEFE7,#F7E2D7 60%,#F3D8CB);text-align:center}
 .tor{position:absolute;top:0;left:50%;transform:translateX(-50%);width:max(100%,760px);pointer-events:none}
 .bells{position:absolute;top:0;width:26px;pointer-events:none;transform-origin:50% 0;animation:sway 4s ease-in-out infinite}
 @keyframes sway{50%{transform:rotate(3deg)}}
@@ -110,6 +110,7 @@ html[lang=mr] .hn .weds{font:600 clamp(22px,5vw,30px) Mukta}
 .scene .pond .row{position:absolute;bottom:-4%;left:0;right:0;display:flex}.scene .pond .row svg{width:50%;flex:none;height:auto}
 .cue{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:3;display:grid;justify-items:center;color:var(--rose2);font:600 11px Mukta;letter-spacing:.24em;text-decoration:none}
 .cue svg{width:20px;height:20px;animation:bob 1.6s ease-in-out infinite}@keyframes bob{50%{transform:translateY(5px)}}
+html[lang=mr] .hn .when,html[lang=mr] .cue,html[lang=mr] .dcue{letter-spacing:.03em;font-size:14px}
 .hpop{opacity:0;transform:translateY(18px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
 body.opened .hpop{opacity:1;transform:none}
 </style>
@@ -139,7 +140,7 @@ body.opened .hpop{opacity:1;transform:none}
 .green{position:absolute;left:-10%;right:-10%;bottom:0;height:clamp(120px,22vw,170px);z-index:2}
 .green svg{width:100%;height:100%}
 .inv{position:relative;z-index:1;width:min(84%,430px);margin:0 auto;background:var(--paper);border-radius:999px 999px 16px 16px/230px 230px 16px 16px;padding:clamp(54px,10vw,70px) clamp(18px,5vw,34px) 40px;box-shadow:0 30px 60px rgba(110,40,30,.16),inset 0 0 0 1.5px var(--line),inset 0 0 0 9px var(--paper),inset 0 0 0 10px rgba(201,160,74,.35)}
-.inv .gan{width:62px;margin:0 auto 4px}
+.inv .gan{width:62px;margin:0 auto 4px}.inv .gan svg{width:100%;height:auto}
 .inv .g{font:400 15px 'Tiro Devanagari Marathi',serif;color:var(--rose2)}
 .inv .shl{font:400 clamp(15px,3.6vw,17px)/1.7 'Tiro Devanagari Marathi',serif;color:var(--ink);margin:10px 0 6px}
 .inv .kul{font:600 13px/1.7 Mukta;color:var(--rose)}
@@ -229,14 +230,14 @@ html[lang=mr] .know h3{font-family:'Rozha One',serif}
 html[lang=mr] .note h3{font-family:'Rozha One',serif}
 .note p{margin:0;font-size:clamp(15px,3.8vw,17px);line-height:1.6;color:var(--soft)}
 .leaf{position:absolute;top:0;bottom:0;width:50%;transform-style:preserve-3d;will-change:transform}
-.leaf svg{width:100%;height:100%}
+.leaf>div:first-child{height:100%}.leaf svg{width:100%;height:100%}
 .leaf.l{left:0;transform-origin:0 50%}.leaf.r{right:0;transform-origin:100% 50%}
 .leaf .nm{position:absolute;top:calc(50% - 1.2em);left:10%;right:10%;padding:.25em .2em .35em!important;border-radius:8px;background:linear-gradient(180deg,#6B2A10,#4A1C0A);box-shadow:inset 0 0 0 2px #C9962E,0 8px 18px rgba(0,0,0,.45);text-align:center;white-space:nowrap;font:400 clamp(14px,min(5.2vw,4.4svh),38px)/1.1 'Playfair Display',serif;color:#F7DFA5;text-shadow:0 2px 6px rgba(0,0,0,.6)}
 html[lang=mr] .leaf .nm{font-family:'Rozha One',serif}
 .leaf.l .nm{left:14%;right:8%}.leaf.r .nm{left:8%;right:14%}
 .strand{position:absolute;top:-8px;width:20px;z-index:3;pointer-events:none}
 @media(max-height:560px){.note{padding:14px 14px 12px;width:90%;top:46%}.note .scr{display:none}.note h3{font-size:20px;margin-bottom:6px}.note p{font-size:12.5px;line-height:1.45}}
-.dcue{position:absolute;bottom:max(16px,3svh);left:50%;transform:translateX(-50%);font:600 11px Mukta;letter-spacing:.24em;color:#F7DFA5;opacity:.8}
+.dcue{position:absolute;bottom:max(16px,3svh);left:0;right:0;padding:0 16px;text-align:center;white-space:nowrap;font:600 11px Mukta;letter-spacing:.24em;color:#F7DFA5;opacity:.8}
 </style>
 <section id="doors" aria-label="A note from the family">
  <div class="stick">
@@ -409,6 +410,23 @@ html[lang=mr] .couple{font-family:'Rozha One',serif;font-size:clamp(36px,9vw,52p
 #toast{position:fixed;left:50%;bottom:24px;z-index:80;transform:translate(-50%,140px);visibility:hidden;background:var(--mar);color:#F7E3BC;padding:10px 22px;border-radius:99px;font:600 14px Mukta;transition:transform .35s,visibility .35s}
 #toast.on{transform:translate(-50%,0);visibility:visible}
 #petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30}
+/* ---------- phone layout fixes ---------- */
+@media(max-width:600px){
+ .know{grid-template-columns:minmax(0,1fr);max-width:340px;margin-top:24px}
+ .know>div{padding:22px 8px}
+ .know>div+div{border-left:0;border-top:1px solid var(--line)}
+ .know p{font-size:17px}
+ .know a{font-size:11px;letter-spacing:.16em}
+ .portal{height:min(80svh,860px)}
+ .note{width:88%;padding:26px 18px 22px}
+ .note .scr{font-size:24px}
+ .inv{width:min(90%,430px);border-radius:999px 999px 16px 16px/180px 180px 16px 16px}
+ .ch{width:22%}
+ #thanks .ele{width:auto;margin-left:-20px;margin-right:-20px}
+ #thanks .made{margin:0 -20px;padding-left:20px;padding-right:20px}
+ .topbar{top:calc(env(safe-area-inset-top) + 10px);right:10px}
+ .pill{min-height:36px;padding:4px 14px;font-size:13px}
+}
 </style>
 <section id="thanks" class="sec">
  <div class="scr rv t" data-mr="प्रेम आणि कृतज्ञतेने">with love and gratitude</div>
