@@ -791,7 +791,14 @@ function startMusic(){if(musicOn)return;musicOn=true;try{ensureCtx();actx.resume
     audioEl.play().catch(()=>{if(audioEl){audioEl=null;if(musicOn)synthStart()}});audioEl.addEventListener&&audioEl.addEventListener("error",()=>{if(audioEl){audioEl=null;if(musicOn)synthStart()}})}
   else if(audioEl)audioEl.play();else synthStart();}
 function stopMusic(){musicOn=false;$("#musicBtn").classList.remove("playing");if(audioEl)audioEl.pause();else synthStop()}
-$("#musicBtn").onclick=()=>musicOn?stopMusic():startMusic();
+$("#musicBtn").onclick=()=>{resumeMusic=false;musicOn?stopMusic():startMusic()};
+/* pause while the guest is away (Maps, WhatsApp, calendar, another tab) and resume when they come back */
+let resumeMusic=false;
+function pauseForAway(){if(musicOn){resumeMusic=true;stopMusic()}}
+document.addEventListener("visibilitychange",()=>{if(document.hidden)pauseForAway();else if(resumeMusic){resumeMusic=false;startMusic()}});
+addEventListener("pagehide",pauseForAway);
+document.addEventListener("click",e=>{if(e.target.closest('a[href^="http"],a[href^="mailto:"],a[href^="sms:"]'))pauseForAway()},true);
+$("#rsvpForm").addEventListener("submit",()=>{if($("#rName").value.trim())pauseForAway()});
 
 observe();
 </script>
