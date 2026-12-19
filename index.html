@@ -102,6 +102,11 @@ h2.title{font-family:var(--serif);font-weight:600;color:var(--maroon);font-size:
 .made{font-size:13px;color:var(--muted);margin-top:22px}
 html[lang=mr] .hero-names,html[lang=mr] .paper-inner .names,html[lang=mr] .person{line-height:1.25}
 html[lang=mr] .ev h3{font-size:38px}
+/* Devanagari must never be letter-spaced or slanted: it splits the joined letters */
+.ganesh-line,.paper-inner .ganesh,.shloka,.kul,.marathi-line{letter-spacing:0}
+html[lang=mr] *{letter-spacing:0!important}
+html[lang=mr] .blessing,html[lang=mr] .ev .desc{font-style:normal}
+html[lang=mr] footer{font-family:'Tiro Devanagari Marathi',serif;font-size:20px}
 html[lang=mr] .ev dt,html[lang=mr] .ev .actions a,html[lang=mr] .caps,html[lang=mr] .count small,html[lang=mr] label.f,html[lang=mr] .btn-main,html[lang=mr] .btn-open,html[lang=mr] .btn-small,html[lang=mr] .tap-hint,html[lang=mr] .gate-hint,html[lang=mr] .know a,html[lang=mr] .hero-date,html[lang=mr] .scroll-cue{letter-spacing:0}
 html[lang=mr] .ev dt{font-size:13px}
 html[lang=mr] .letter p{font-size:14.5px}html[lang=mr] .letter .sign{font-size:24px}
@@ -248,7 +253,7 @@ footer{background:var(--maroon-d);color:var(--gold-l);text-align:center;padding:
         <div class="ganesh">॥ श्री गणेशाय नमः ॥</div>
         <p style="margin-top:14px" class="t" data-mr="शुभविवाह निमंत्रण">Wedding Invitation</p>
         <div class="names t" data-mr="पूजा<span class=&quot;weds&quot;>व</span>गुरुप्रसाद">Pooja<span class="weds">weds</span>Guruprasad</div>
-        <p class="t" data-mr="आपल्या उपस्थितीची<br/>आग्रहाची विनंती">request the honour of your presence<br/>to celebrate their union</p>
+        <p class="t" data-mr="आपण अगत्य उपस्थित राहावे,<br/>ही आग्रहाची विनंती">request the honour of your presence<br/>to celebrate their union</p>
         <p style="margin-top:10px;font-family:var(--serif);font-size:17px;color:var(--maroon);letter-spacing:3px" class="t" data-mr="मंगळवार · १६ · ०२ · २०२७">TUESDAY · 16 FEB 2027</p>
         <button class="btn-open t" id="openBtn" data-mr="निमंत्रण उघडा">Open Invitation</button>
       </div>
@@ -271,7 +276,7 @@ footer{background:var(--maroon-d);color:var(--gold-l);text-align:center;padding:
   <div class="shade"></div>
   <nav>
     <div class="nav-names t" data-mr="पूजा व गुरुप्रसाद">Pooja &amp; Guruprasad</div>
-    <a href="#home" class="t" data-mr="मुख्यपृष्ठ">Home</a><a href="#invite" class="t" data-mr="निमंत्रण">Invitation</a><a href="#countdown" class="t" data-mr="काउंटडाउन">Countdown</a><a href="#story" class="t" data-mr="संदेश">Our Note</a>
+    <a href="#home" class="t" data-mr="मुख्यपृष्ठ">Home</a><a href="#invite" class="t" data-mr="निमंत्रण">Invitation</a><a href="#countdown" class="t" data-mr="उलटगणती">Countdown</a><a href="#story" class="t" data-mr="संदेश">Our Note</a>
     <a href="#events" class="t" data-mr="मंगल कार्यक्रम">Celebrations</a><a href="#hashtag" class="t" data-mr="हॅशटॅग">Hashtag</a>
   </nav>
 </div>
@@ -365,7 +370,7 @@ footer{background:var(--maroon-d);color:var(--gold-l);text-align:center;padding:
       <div class="kul">॥ श्री चाफनाथ भैरी प्रसन्न ॥<br/>॥ श्री धनिन माता प्रसन्न ॥<br/>॥ श्री लक्ष्मी पल्लीनाथ प्रसन्न ॥</div>
       <div class="divider">✦</div>
       <p class="host t" data-mr="सप्रेम नमस्कार वि.वि.">Smt. Jyoti &amp; Shri Prakash Gopinath Chalke</p>
-      <p class="blessing t" style="margin-top:10px" data-mr="आमच्या येथे श्री कृपेकरून">With the blessings of the Almighty, request the pleasure of your company at the wedding of their beloved daughter</p>
+      <p class="blessing t" style="margin-top:10px" data-mr="आमच्या येथे श्रीकृपेकरून">With the blessings of the Almighty, request the pleasure of your company at the wedding of their beloved daughter</p>
       <div class="person reveal t" data-mr="चि. सौ. कां. पूजा">Pooja</div>
       <div class="amp t" data-mr="आणि">with</div>
       <div class="person reveal t" data-mr="चि. गुरुप्रसाद">Guruprasad</div>
@@ -477,7 +482,7 @@ footer{background:var(--maroon-d);color:var(--gold-l);text-align:center;padding:
     </svg>
   </div>
 </section>
-<footer>Pooja &amp; Guruprasad · 16.02.2027</footer>
+<footer class="t" data-mr="पूजा व गुरुप्रसाद · १६.०२.२०२७">Pooja &amp; Guruprasad · 16.02.2027</footer>
 </main>
 <div class="toast" id="toast"></div>
 
@@ -647,7 +652,7 @@ function drawEvents(){
     </dl>
     <div class="actions">
       <a href="${MAPS}" target="_blank" rel="noopener">${MR?"नकाशा पहा →":"View location →"}</a>
-      <a href="${calLink(ev)}" target="_blank" rel="noopener">${MR?"＋ कॅलेंडर":"＋ Calendar"}</a>
+      <a href="${calLink(ev)}" target="_blank" rel="noopener">${MR?"कॅलेंडरमध्ये जोडा":"＋ Calendar"}</a>
     </div>
   </article>
  </div>`}).join("");
