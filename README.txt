@@ -12,14 +12,15 @@ Adding the song later:
 
 Edit details:
 - Open index.html and look for EDIT YOUR DETAILS HERE near the bottom.
-- RSVP_WHATSAPP: the family's WhatsApp number with country code, no +, e.g. "919876543210".
-  Left empty, guests pick who to send their reply to.
 - MAPS: Google Maps link for the venue.
 >>>>>>> bf620d755264fa8bc8a95eef403299b2530282db
 
 Music:
-- music.mp3 is an instrumental that plays when a guest opens the scroll.
-  Replace it with your own song (same file name) to change it.
+- The song plays from music.mp3 when a guest opens the scroll.
+- To use "Sar Sukhachi Shravani", save the song as music.mp3 and replace the file in this folder
+  (on GitHub: Add file > Upload files, name it music.mp3, commit).
+- The song pauses when a guest opens the map, WhatsApp, calendar, email or SMS,
+  or switches app/tab, and resumes when they come back.
 
 Language:
 - The मराठी / English button at the top switches every text on the page.

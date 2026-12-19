@@ -156,7 +156,6 @@ html[lang=mr] .letter p{font-size:14.5px}html[lang=mr] .letter .sign{font-size:2
 .shloka{font-family:var(--deva);color:var(--rose);font-size:15px;line-height:1.8}
 .blessing{font-family:var(--serif);font-size:19px;line-height:1.5;color:var(--ink);margin-top:20px;font-style:italic}
 .person{font-family:var(--serif);font-weight:600;font-size:46px;color:var(--maroon);margin-top:22px;line-height:1}
-.person-sub{font-size:13px;color:var(--muted);margin-top:6px}
 .amp{font-family:var(--script);font-size:46px;color:var(--gold-d);margin:10px 0 -6px}
 
 /* chhatri divider */
@@ -216,33 +215,8 @@ html[lang=mr] .letter p{font-size:14.5px}html[lang=mr] .letter .sign{font-size:2
 .ev .actions .soon{opacity:.6;cursor:default}
 .ev-block{margin-bottom:60px}
 
-/* ============ RSVP ============ */
-#rsvp{background:linear-gradient(180deg,var(--cream),#f6e4d0)}
-.rsvp-card{background:#fffaf2;border:1px solid var(--gold);border-radius:120px 120px 14px 14px;padding:56px 22px 28px;margin-top:6px;text-align:left;
-  box-shadow:inset 0 0 0 6px #fffaf2,inset 0 0 0 7px rgba(201,161,74,.4),0 16px 40px rgba(107,20,34,.12)}
-.rsvp-card .head{text-align:center;margin-bottom:22px}
-label.f{display:block;font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin:18px 0 6px}
-input.f,textarea.f,select.f{width:100%;border:none;border-bottom:1px solid rgba(201,161,74,.7);background:transparent;padding:8px 2px;font-family:var(--serif);font-size:18px;color:var(--ink);outline:none;border-radius:0}
-textarea.f{border:1px solid rgba(201,161,74,.7);border-radius:8px;min-height:80px;padding:10px;resize:vertical}
-input.f:focus,textarea.f:focus{border-color:var(--maroon)}
-.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.choice{border:1px solid rgba(201,161,74,.7);border-radius:12px;padding:12px 4px;text-align:center;cursor:pointer;transition:all .3s;background:#fff}
-.choice .e{font-size:22px;display:block}
-.choice b{display:block;font-family:var(--serif);font-size:15px;color:var(--maroon);margin-top:4px;line-height:1.1}
-.choice small{font-size:10px;color:var(--muted)}
-.choice.on{background:var(--maroon);border-color:var(--maroon);transform:translateY(-3px);box-shadow:0 8px 18px rgba(107,20,34,.3)}
-.choice.on b{color:var(--gold-l)}.choice.on small{color:#e8cdb6}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{border:1px solid rgba(201,161,74,.7);border-radius:30px;padding:7px 14px;font-family:var(--serif);font-size:16px;cursor:pointer;color:var(--maroon);background:#fff;user-select:none}
-.chip.on{background:var(--gold);color:#fff;border-color:var(--gold)}
-.stepper{display:flex;align-items:center;gap:14px}
-.stepper button{width:34px;height:34px;border-radius:50%;border:1px solid var(--gold);background:#fff;color:var(--maroon);font-size:18px;cursor:pointer}
-.stepper span{font-family:var(--serif);font-size:24px;color:var(--maroon);min-width:24px;text-align:center}
-.btn-main{display:block;width:100%;margin-top:26px;border:none;cursor:pointer;padding:16px;border-radius:40px;color:#fff3dc;font-family:var(--sans);font-size:12px;letter-spacing:3px;text-transform:uppercase;
-  background:linear-gradient(135deg,#c2414f,var(--maroon));box-shadow:0 10px 24px rgba(107,20,34,.35)}
-
 /* ============ HASHTAG / THANK YOU ============ */
-#hashtag{background:linear-gradient(180deg,#f6e4d0,var(--cream))}
+#hashtag{background:linear-gradient(180deg,var(--cream),#f6e4d0 50%,var(--cream))}
 .hashtag{font-family:var(--serif);font-weight:600;font-size:34px;color:var(--maroon);margin:14px 0 8px;word-break:break-word}
 .btn-small{display:inline-flex;gap:8px;align-items:center;margin-top:14px;border:none;cursor:pointer;padding:11px 20px;border-radius:30px;color:#fff3dc;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;
   background:linear-gradient(135deg,#c2414f,var(--maroon))}
@@ -298,7 +272,7 @@ footer{background:var(--maroon-d);color:var(--gold-l);text-align:center;padding:
   <nav>
     <div class="nav-names t" data-mr="पूजा व गुरुप्रसाद">Pooja &amp; Guruprasad</div>
     <a href="#home" class="t" data-mr="मुख्यपृष्ठ">Home</a><a href="#invite" class="t" data-mr="निमंत्रण">Invitation</a><a href="#countdown" class="t" data-mr="काउंटडाउन">Countdown</a><a href="#story" class="t" data-mr="संदेश">Our Note</a>
-    <a href="#events" class="t" data-mr="मंगल कार्यक्रम">Celebrations</a><a href="#rsvp" class="t" data-mr="उत्तर कळवा">RSVP</a><a href="#hashtag" class="t" data-mr="हॅशटॅग">Hashtag</a>
+    <a href="#events" class="t" data-mr="मंगल कार्यक्रम">Celebrations</a><a href="#hashtag" class="t" data-mr="हॅशटॅग">Hashtag</a>
   </nav>
 </div>
 
@@ -393,10 +367,8 @@ footer{background:var(--maroon-d);color:var(--gold-l);text-align:center;padding:
       <p class="host t" data-mr="सप्रेम नमस्कार वि.वि.">Smt. Jyoti &amp; Shri Prakash Gopinath Chalke</p>
       <p class="blessing t" style="margin-top:10px" data-mr="आमच्या येथे श्री कृपेकरून">With the blessings of the Almighty, request the pleasure of your company at the wedding of their beloved daughter</p>
       <div class="person reveal t" data-mr="चि. सौ. कां. पूजा">Pooja</div>
-      <div class="person-sub t" data-mr="सौ. ज्योती व श्री. प्रकाश गोपीनाथ चाळके, मु.पो. चाफवली, ता. संगमेश्वर, जि. रत्नागिरी यांची तृतीय कन्या">Third daughter · Chafawali, Sangameshwar</div>
       <div class="amp t" data-mr="आणि">with</div>
       <div class="person reveal t" data-mr="चि. गुरुप्रसाद">Guruprasad</div>
-      <div class="person-sub t" data-mr="सौ. स्नेहा व श्री. राजेंद्र गंगाराम मावळणकर, मु.पो. देवळे, ता. संगमेश्वर, जि. रत्नागिरी यांचा कनिष्ठ पुत्र">Younger son of Smt. Sneha &amp; Shri Rajendra Gangaram Mavalankar · Devle, Sangameshwar</div>
       <div class="divider">❀</div>
       <p class="caps t" data-mr="मंगळवार, दि. १६ फेब्रुवारी २०२७ · दुपारी १२ वा. १५ मि.">Tuesday · 16 February 2027 · 12:15 PM</p>
     </div>
@@ -467,37 +439,6 @@ footer{background:var(--maroon-d);color:var(--gold-l);text-align:center;padding:
   <div id="eventList"></div>
 </section>
 
-<!-- ================= RSVP ================= -->
-<section id="rsvp">
-  <form class="rsvp-card reveal" id="rsvpForm" autocomplete="on">
-    <div class="head">
-      <span class="kicker t" data-mr="कृपया कळवा">kindly reply</span>
-      <h2 class="title t" style="font-size:36px" data-mr="आपण येणार ना?">Will you join us?</h2>
-      <p class="sub t" data-mr="आपण येणार आहात का ते आम्हाला कळवा">Kindly let us know if you'll be joining us.</p>
-    </div>
-    <label class="f t" for="rName" data-mr="आपले नाव *">Your name *</label>
-    <input class="f" id="rName" name="name" placeholder="Full name" required />
-    <label class="f t" data-mr="आपण येणार का? *">Will you attend? *</label>
-    <div class="choices" id="attend">
-      <div class="choice on" data-v="Joyfully accepts"><span class="e">🌸</span><b class="t" data-mr="नक्की येऊ">Joyfully accepts</b><small class="t" data-mr="मी येणार">I'll be there</small></div>
-      <div class="choice" data-v="Might attend"><span class="e">🙂</span><b class="t" data-mr="कदाचित">Might attend</b><small class="t" data-mr="अजून नक्की नाही">Not sure yet</small></div>
-      <div class="choice" data-v="Regretfully declines"><span class="e">🙏</span><b class="t" data-mr="येऊ शकणार नाही">Regretfully declines</b><small class="t" data-mr="क्षमस्व">Can't make it</small></div>
-    </div>
-    <div id="attendExtra">
-      <label class="f t" data-mr="कोणत्या कार्यक्रमांना?">Which ceremonies?</label>
-      <div class="chips" id="evChips"></div>
-      <label class="f t" data-mr="एकूण पाहुणे">Number of guests</label>
-      <div class="stepper"><button type="button" id="gMinus">−</button><span id="gCount">1</span><button type="button" id="gPlus">+</button></div>
-    </div>
-    <label class="f t" for="rPhone" data-mr="फोन">Phone</label>
-    <input class="f" id="rPhone" name="phone" type="tel" placeholder="Contact number" />
-    <label class="f t" for="rMsg" data-mr="शुभेच्छा संदेश">A message for the couple</label>
-    <textarea class="f" id="rMsg" name="message" placeholder="Your blessings…"></textarea>
-    <button class="btn-main t" type="submit" data-mr="व्हॉट्सॲपवर उत्तर पाठवा">Send RSVP on WhatsApp</button>
-    <p class="sub t" style="text-align:center;font-size:12px" data-mr="आपले उत्तर व्हॉट्सॲपमध्ये तयार होऊन उघडेल">Your reply opens in WhatsApp, ready to send to the family.</p>
-  </form>
-</section>
-
 <!-- ================= HASHTAG ================= -->
 <section id="hashtag">
   <div class="medallion reveal" style="font-size:30px;font-family:var(--script)">P&amp;G</div>
@@ -543,12 +484,9 @@ footer{background:var(--maroon-d);color:var(--gold-l);text-align:center;padding:
 <script>
 /* =======================================================
    EDIT YOUR DETAILS HERE
-   - RSVP_WHATSAPP: family WhatsApp number (country code, no +), e.g. "919876543210".
-     Left empty, WhatsApp lets the guest pick who to send the reply to.
    - MAPS: Google Maps link for the venue
    - Put your own song next to index.html as "music.mp3" to change the music
    ======================================================= */
-const RSVP_WHATSAPP = "";
 const MAPS = "https://maps.app.goo.gl/HSicmkvtjyzZm6Zp6";
 const ADDR_EN = "Chafawali Marathwadi, Sangameshwar, Ratnagiri – 415807";
 const ADDR_MR = "मु.पो. चाफवली मराठवाडी, ता. संगमेश्वर, जि. रत्नागिरी – ४१५८०७";
@@ -716,25 +654,6 @@ function drawEvents(){
   observe();
 }
 
-/* ---------- RSVP ---------- */
-let attend="Joyfully accepts",guests=1;const chosen=new Set(EVENTS.map(e=>e.id));
-document.querySelectorAll(".choice").forEach(c=>c.onclick=()=>{document.querySelectorAll(".choice").forEach(x=>x.classList.remove("on"));c.classList.add("on");attend=c.dataset.v;
-  $("#attendExtra").style.display=attend==="Regretfully declines"?"none":"block"});
-function drawChips(){
-  $("#evChips").innerHTML=EVENTS.map(e=>`<span class="chip${chosen.has(e.id)?" on":""}" data-n="${e.id}">${MR?e.mr.name:e.en.name}</span>`).join("");
-  $("#evChips").querySelectorAll(".chip").forEach(c=>c.onclick=()=>{c.classList.toggle("on");c.classList.contains("on")?chosen.add(c.dataset.n):chosen.delete(c.dataset.n)});
-}
-$("#gMinus").onclick=()=>{guests=Math.max(1,guests-1);$("#gCount").textContent=guests};$("#gPlus").onclick=()=>{guests=Math.min(20,guests+1);$("#gCount").textContent=guests};
-$("#rsvpForm").addEventListener("submit",e=>{
-  e.preventDefault();const name=$("#rName").value.trim();if(!name){toast(MR?"कृपया आपले नाव लिहा":"Please enter your name");$("#rName").focus();return}
-  let msg=`🌸 RSVP · Pooja & Guruprasad's wedding 🌸\n\nName: ${name}\nResponse: ${attend}`;
-  if(attend!=="Regretfully declines")msg+=`\nGuests: ${guests}\nAttending: ${EVENTS.filter(e=>chosen.has(e.id)).map(e=>e.en.name).join(", ")||"—"}`;
-  if($("#rPhone").value.trim())msg+=`\nPhone: ${$("#rPhone").value.trim()}`;
-  if($("#rMsg").value.trim())msg+=`\n\nMessage: ${$("#rMsg").value.trim()}`;
-  window.open(`https://wa.me/${RSVP_WHATSAPP}?text=${encodeURIComponent(msg)}`,"_blank");
-  toast(attend==="Regretfully declines"?(MR?"धन्यवाद, आपली उणीव भासेल 🙏":"Thank you, you'll be missed 🙏"):(MR?"धन्यवाद! आपली वाट पाहत आहोत 🌸":"Thank you! We can't wait to see you 🌸"));burst();
-});
-
 /* ---------- hashtag & share ---------- */
 $("#copyTag").onclick=()=>copy(HASHTAG,MR?"हॅशटॅग कॉपी केला ✨":"Hashtag copied ✨");
 const shareText="You are invited to the wedding of Pooja & Guruprasad – Tuesday, 16 February 2027, Chafawali Marathwadi, Sangameshwar, Ratnagiri 🌸\nपूजा व गुरुप्रसाद यांच्या शुभविवाहाचे सस्नेह निमंत्रण!";
@@ -749,8 +668,7 @@ document.querySelectorAll("[data-map]").forEach(a=>a.href=MAPS);
 document.querySelectorAll(".t").forEach(e=>e.dataset.en=e.innerHTML);
 function setLang(mr){MR=mr;document.documentElement.lang=mr?"mr":"en";$("#langBtn").textContent=mr?"English":"मराठी";
   document.querySelectorAll(".t").forEach(e=>e.innerHTML=mr?e.dataset.mr:e.dataset.en);
-  $("#rName").placeholder=mr?"पूर्ण नाव":"Full name";$("#rPhone").placeholder=mr?"संपर्क क्रमांक":"Contact number";$("#rMsg").placeholder=mr?"आपले आशीर्वाद…":"Your blessings…";
-  drawEvents();drawChips();gateHint();tick();try{localStorage.setItem("pg-lang",mr?"mr":"en")}catch(_){}}
+  drawEvents();gateHint();tick();try{localStorage.setItem("pg-lang",mr?"mr":"en")}catch(_){}}
 $("#langBtn").onclick=()=>setLang(!MR);
 let savedLang="en";try{savedLang=localStorage.getItem("pg-lang")||"en"}catch(_){}
 setLang(savedLang==="mr");
@@ -791,7 +709,13 @@ function startMusic(){if(musicOn)return;musicOn=true;try{ensureCtx();actx.resume
     audioEl.play().catch(()=>{if(audioEl){audioEl=null;if(musicOn)synthStart()}});audioEl.addEventListener&&audioEl.addEventListener("error",()=>{if(audioEl){audioEl=null;if(musicOn)synthStart()}})}
   else if(audioEl)audioEl.play();else synthStart();}
 function stopMusic(){musicOn=false;$("#musicBtn").classList.remove("playing");if(audioEl)audioEl.pause();else synthStop()}
-$("#musicBtn").onclick=()=>musicOn?stopMusic():startMusic();
+$("#musicBtn").onclick=()=>{resumeMusic=false;musicOn?stopMusic():startMusic()};
+/* pause while the guest is away (Maps, WhatsApp, calendar, another tab) and resume when they come back */
+let resumeMusic=false;
+function pauseForAway(){if(musicOn){resumeMusic=true;stopMusic()}}
+document.addEventListener("visibilitychange",()=>{if(document.hidden)pauseForAway();else if(resumeMusic){resumeMusic=false;startMusic()}});
+addEventListener("pagehide",pauseForAway);
+document.addEventListener("click",e=>{if(e.target.closest('a[href^="http"],a[href^="mailto:"],a[href^="sms:"]'))pauseForAway()},true);
 
 observe();
 </script>
